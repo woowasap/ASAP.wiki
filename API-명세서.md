@@ -361,3 +361,167 @@
 - **예외 타입:** `NotExistsProductException`
 - **응답 코드:** 400 Bad Request
 
+# Order
+
+## 제품 주문
+
+특정 제품을 주문합니다.
+
+- **URL:** `/v1/orders/products/{product-id}`
+- **메서드:** `POST`
+- **요청 파라미터:**
+  - `product-id` (경로 변수, 필수): 주문할 제품의 식별자
+- **요청 헤더:**
+  - `Authorization:` JWT
+
+- **Request Body**
+```json
+{
+	"quantity": "number"
+}
+```
+  
+- **응답 예시:**
+  - 성공 시 응답 코드: 200 OK
+
+- **Response Body**
+```json
+{
+	"orderId": "number"
+}
+```
+
+## 장바구니 주문
+
+장바구니에 있는 제품들을 주문합니다.
+
+- **URL:** `/v1/orders/carts/{cart-id}`
+- **메서드:** `POST`
+- **요청 파라미터:**
+  - `cart-id` (경로 변수, 필수): 주문할 장바구니의 식별자
+- **요청 헤더:**
+  - `Authorization:` JWT
+
+- **응답 예시:**
+  - 성공 시 응답 코드: 200 OK
+- **Response Body**
+```json
+{
+	"orderId": "number"
+}
+```
+
+## 사용자 주문 목록 조회
+
+특정 사용자의 주문 목록을 조회합니다.
+
+- **URL:** `/v1/orders`
+- **메서드:** `GET`
+- **요청 파라미터:**
+  - `page` (정수, 선택): 페이지 번호 (기본값: 1)
+  - `size` (정수, 선택): 페이지당 주문 수 (기본값: 20)
+- **요청 헤더:**
+  - `Authorization:` JWT
+
+- **응답 예시:**
+  - 성공 시 응답 코드: 200 OK
+  
+- **ResponseBody**
+```json
+{ 
+	"orders" : [
+		{ 
+			"orderId" : "number",
+			"products" : [ 
+				{ 
+					"productId" : "number",
+					"name" : "string", 
+					"price" : "number", 
+					"quantity" : "number" 
+				}
+			],
+			"totalPrice": "number",
+			"createdAt": "string", 
+		}, 
+	], 
+	"page" : "number",
+	"totalPage" : "number"
+}
+```
+
+## 주문 상세 조회
+
+특정 주문의 상세 정보를 조회합니다.
+
+- **URL:** `/v1/orders/{order-id}`
+- **메서드:** `GET`
+- **요청 파라미터:**
+  - `order-id` (경로 변수, 필수): 조회할 주문의 식별자
+- **요청 헤더:**
+  - `Authorization:` JWT
+
+- **응답 예시:**
+  - 성공 시 응답 코드: 200 OK
+
+- **Response Body**
+```json
+{ 
+	"orderId" : "number",
+	"products" : [ 
+		{ 
+			"productId" : "number",
+			"name" : "string", 
+			"price" : "number", 
+			"quantity" : "number" 
+		}
+	],
+	"totalPrice": "number",
+	"createdAt": "string", 
+}
+```
+
+## 에러 처리
+
+주문 관련 예외 상황에 대한 처리를 수행합니다.
+
+### 제품을 찾을 수 없는 예외 처리
+
+- **예외 타입:** `DoesNotFindProductException`
+- **응답 코드:** 400 Bad Request
+
+### 주문이 이루어지지 않은 예외 처리
+
+- **예외 타입:** `DoesNotOrderedException`
+- **응답 코드:** 400 Bad Request
+
+### 유효하지 않은 주문 제품 예외 처리
+
+- **예외 타입:** `InvalidOrderProductException`
+- **응답 코드:** 400 Bad Request
+
+### 유효하지 않은 가격 예외 처리
+
+- **예외 타입:** `InvalidPriceException`
+- **응답 코드:** 400 Bad Request
+
+### 유효하지 않은 제품 판매 시간 예외 처리
+
+- **예외 타입:** `InvalidProductSaleTimeException`
+- **응답 코드:** 400 Bad Request
+
+### 유효하지 않은 수량 예외 처리
+
+- **예외 타입:** `InvalidQuantityException`
+- **응답 코드:** 400 Bad Request
+
+### 주문을 찾을 수 없는 예외 처리
+
+- **예외 타입:** `DoesNotFindOrderException`
+- **응답 코드:** 400 Bad Request
+
+### 장바구니를 찾을 수 없는 예외 처리
+
+- **예외 타입:** `DoesNotFindCartException`
+- **응답 코드:** 400 Bad Request
+
+# 
