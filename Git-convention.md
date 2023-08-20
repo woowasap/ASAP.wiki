@@ -1,12 +1,8 @@
 # Git Convention
 
-## Git Convention
-
 기본적으로 `Git Commit Convention`은 [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y) 을 따른다.
 
 ## Commit Convention
-
-### Format of the commit message
 
 ```text
 <type>(<scope>): <subject>
