@@ -30,14 +30,14 @@
 <h3>☀️ Meeting </h3>
 
 <details>
-<summary>Sprint Review</summary>
+<summary>Sprint Plan</summary>
     <ul>
         <li><a href="">Sprint</a></li>
     </ul>
 </details>
 
 <details>
-<summary>Sprint Plan</summary>
+<summary>Sprint Review</summary>
     <ul>
         <li><a href="">Sprint</a></li>
     </ul>
