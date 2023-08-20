@@ -32,14 +32,14 @@
 <details>
 <summary>Sprint Review</summary>
     <ul>
-        <li><a href="">Sprint1</a></li>
+        <li><a href="">Sprint</a></li>
     </ul>
 </details>
 
 <details>
 <summary>Sprint Plan</summary>
     <ul>
-        <li><a href="">Sprint2</a></li>
+        <li><a href="">Sprint</a></li>
     </ul>
 </details>
 
