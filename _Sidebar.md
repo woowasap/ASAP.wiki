@@ -9,7 +9,7 @@
     <ul>
         <li><a href="">Git</a></li>
         <li><a href="">Branch</a></li>
-        <li><a href="">Code</a></li>
+        <li><a href="https://github.com/woowasap/ASAP/wiki/Code-convention">Code</a></li>
     </ul>
 
 <h3>👨‍💻 Manual</h3>
