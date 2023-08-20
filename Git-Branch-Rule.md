@@ -1,4 +1,4 @@
-# Git branch Rule
+# Git Branch Rule
 
 `git flow` 전략을 사용해서 각 branch를 관리한다.
 
