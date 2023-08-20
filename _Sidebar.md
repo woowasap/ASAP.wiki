@@ -28,20 +28,14 @@
     </ul>
 
 <h3>☀️ Meeting </h3>
-
-<details>
-<summary>Sprint Plan</summary>
-    <ul>
-        <li><a href="">Sprint</a></li>
-    </ul>
-</details>
-
-<details>
-<summary>Sprint Review</summary>
-    <ul>
-        <li><a href="">Sprint</a></li>
-    </ul>
-</details>
+<ul>
+    <li><a href="">Sprint 1</a></li>
+    <li><a href="">Sprint 2</a></li>
+    <li><a href="">Sprint 3</a></li>
+    <li><a href="">Sprint 4</a></li>
+    <li><a href="">Sprint 5</a></li>
+    <li><a href="">Sprint 6</a></li>
+</ul>
 
 <h3> ⚙️ Sharing Skills</h3>
 <ul>
