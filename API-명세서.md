@@ -524,4 +524,58 @@
 - **예외 타입:** `DoesNotFindCartException`
 - **응답 코드:** 400 Bad Request
 
-# 
+# Pay
+
+## 결제 요청
+
+주문에 대한 결제를 요청합니다.
+
+- **URL:** `/v1/pays/{orderId}`
+- **메서드:** `POST`
+- **요청 파라미터:**
+  - `orderId` (경로 변수, 필수): 결제할 주문의 식별자
+- **RequestBody:**
+```json
+{
+	"payType": "string",
+	"isSuccess": "boolean"
+}
+```
+- **요청 헤더:**
+  - `Authorization:` JWT
+
+- **응답 예시:**
+  - 성공 시 응답 코드: 200 OK
+- **Response Body:**
+```json
+{
+	"isSuccess": "boolean"
+}
+```
+
+## 에러 처리
+
+### 결제 정보를 찾을 수 없는 예외 처리
+
+- **예외 타입:** `DoesNotFindPaymentException`
+- **응답 코드:** 400 Bad Request
+
+### 주문을 찾을 수 없는 예외 처리
+
+- **예외 타입:** `DoesNotFindOrderException`
+- **응답 코드:** 400 Bad Request
+
+### 중복 결제 예외 처리
+
+- **예외 타입:** `DuplicatedPayException`
+- **응답 코드:** 400 Bad Request
+
+### 유효하지 않은 인자 예외 처리
+
+- **예외 타입:** `MethodArgumentNotValidException`
+- **응답 코드:** 400 Bad Request
+
+### 결제 사용자 불일치 예외 처리
+
+- **예외 타입:** `PayUserNotMatchException`
+- **응답 코드:** 403 Forbidden
