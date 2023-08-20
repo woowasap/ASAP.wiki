@@ -9,6 +9,9 @@
 
 - 단위 기간 :  3~4일
 - 스프린트 2~3개가 끝날 때마다 KPT 방식 회고
+- <a href="">Sprint1</a>
+- <a href="">Sprint2,3,4</a>
+- <a href="">Sprint5,6</a> 
 
 > KPT란?
 > 
