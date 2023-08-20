@@ -1,6 +1,6 @@
 ## Complete
-### Sprint2 : 20%
-### Sprint3 : 45%
+### Sprint2 : 45%
+### Sprint3 : 80%
 ### Sprint4 : 91%
 
 ## Review
