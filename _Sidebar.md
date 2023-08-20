@@ -17,7 +17,7 @@
         <li><a href="">Work Manual</a></li>
     </ul>
 
-<h3>🧑‍⚖️ Culture </h3>
+<h3>🖌️ Culture </h3>
     <ul>
         <li><a href="https://github.com/woowasap/ASAP/wiki/Team-Culture">Team Culture</a></li>
     </ul>
