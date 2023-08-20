@@ -1,6 +1,6 @@
 # PR Rule
 
-- review for merge : 최소 1명의 Approve를 받아야 한다.
+- 최소 1명의 Approve(코드리뷰)를 받아야 한다.
 - 깔끔하게 Git Commit 이력을 관라하기 위해서 `Squash And Merge` 를 사용한다.
 - 자신의 PR은 자신이 Merge 한다.
 
