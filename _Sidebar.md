@@ -7,8 +7,9 @@
 
 <h3>🎨 Convention </h3>
     <ul>
-        <li><a href="">Git</a></li>
-        <li><a href="">Branch</a></li>
+        <li><a href="https://github.com/woowasap/ASAP/wiki/Git-convention">Git</a></li>
+        <li><a href="https://github.com/woowasap/ASAP/wiki/Git-Branch-Rule">Branch Rule</a></li>
+        <li><a href="https://github.com/woowasap/ASAP/wiki/PR-Rule">PR Rule</a></li>
         <li><a href="https://github.com/woowasap/ASAP/wiki/Code-convention">Code</a></li>
     </ul>
 
