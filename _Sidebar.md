@@ -31,11 +31,8 @@
 <h3>☀️ Meeting </h3>
 <ul>
     <li><a href="">Sprint 1</a></li>
-    <li><a href="">Sprint 2</a></li>
-    <li><a href="">Sprint 3</a></li>
-    <li><a href="">Sprint 4</a></li>
-    <li><a href="">Sprint 5</a></li>
-    <li><a href="">Sprint 6</a></li>
+    <li><a href="">Sprint 2, 3, 4</a></li>
+    <li><a href="">Sprint 5, 6</a></li>
 </ul>
 
 <h3> ⚙️ Sharing Skills</h3>
