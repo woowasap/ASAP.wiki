@@ -19,7 +19,7 @@
 
 <h3>🧑‍⚖️ Culture </h3>
     <ul>
-        <li><a href="">Team Culture</a></li>
+        <li><a href="https://github.com/woowasap/ASAP/wiki/Team-Culture">Team Culture</a></li>
     </ul>
 
 <h3>☀️ Meeting </h3>
