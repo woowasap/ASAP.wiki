@@ -1,4 +1,4 @@
-<h3>🏠 Home</h3>
+<h2><a href="https://github.com/woowasap/ASAP/wiki">🏠 Home</a></h2>
 
 <h3> 🧭 API </h3>
 <ul>
