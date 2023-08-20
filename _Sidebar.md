@@ -45,7 +45,7 @@
 
 <h3> ⚙️ Sharing Skills</h3>
 <ul>
-    <li><a href="">기술공유1</a></li>
+    <li><a href="https://0101-00010001.notion.site/3-JPA-29ea9ad7b93d430eab73ac37db1824b9?pvs=4">JPA</a></li>
 </ul>
 
 <h3>Trial and Errors</h3>
