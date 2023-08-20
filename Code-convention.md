@@ -111,7 +111,7 @@
 
 ### 4. Test Coverage
 
-- 테스트 커버리지의 목표는 100%로 한다.
+- 테스트 커버리지의 목표는 70%로 한다.
 - 단 DTO, Lombok 등 자동생성되거나 테스트가 필요없는 경우 테스트 커버리지에서 제외한다.
 - [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=woowasap_ASAP&metric=coverage)](https://sonarcloud.io/summary/new_code?id=woowasap_ASAP)
 ![스크린샷 2023-08-20 오후 3 36 05](https://github.com/woowasap/ASAP/assets/91328539/e622debf-318f-4ebb-ba31-2c2e20d30389)
