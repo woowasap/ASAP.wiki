@@ -2,7 +2,7 @@
 
 <h3> 🧭 API </h3>
 <ul>
-    <li><a href="">API 명세</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세</a></li>
 </ul>
 
 <h3>🎨 Convention </h3>
