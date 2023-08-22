@@ -32,7 +32,7 @@
 <ul>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-1">Sprint 1</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-2,-3,-4">Sprint 2, 3, 4</a></li>
-    <li><a href="">Sprint 5, 6</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-5,-6">Sprint 5, 6</a></li>
 </ul>
 
 <h3> ⚙️ Sharing Skills</h3>
