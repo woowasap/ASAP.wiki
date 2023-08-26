@@ -11,7 +11,8 @@
 - 스프린트 2~3개가 끝날 때마다 KPT 방식 회고
 - <a href="https://github.com/woowasap/ASAP/wiki/Sprint-1">Sprint1</a>
 - <a href="https://github.com/woowasap/ASAP/wiki/Sprint-2,-3,-4">Sprint2,3,4</a>
-- <a href="https://github.com/woowasap/ASAP/wiki/Sprint-5,-6">Sprint5,6</a> 
+- <a href="https://github.com/woowasap/ASAP/wiki/Sprint-5,-6">Sprint5,6</a>
+- <a href="https://github.com/woowasap/ASAP/wiki/Sprint-7,-8">Sprint7,8</a>
 
 > KPT란?
 > 
