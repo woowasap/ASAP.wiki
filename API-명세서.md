@@ -10,8 +10,8 @@
 
 ``` json
 {
-    "username": "newuser",
-    "password": "secretpassword"
+    "username": "string",
+    "password": "string"
 }
 ```
 
@@ -35,8 +35,8 @@
 
 ```json
 {
-    "username": "existinguser",
-    "password": "existingpassword"
+    "username": "string",
+    "password": "string"
 }
 ```
 
@@ -46,6 +46,12 @@
 
 - **응답 예시:**
   - 성공 시 응답 코드: 200 OK
+
+```json
+{
+    "accessToken": "string"
+}
+```
 
 - **에러 상황:**
   - 인증 예외 발생 시 응답 코드: 400 Bad Request
@@ -64,12 +70,12 @@
 
 ``` json
 {
-     "name": "string",
-     "description": "string",
-     "price": "string",
-     "quantity": "number",
-     "startTime":  "string",
-     "endTime" : "string"
+    "name": "멋진스마트폰",
+    "price": "1000",
+    "description" : "멋진 스마트폰 설명",
+    "quantity" : 123
+    "startTime": "2023-08-22T12:53:31.950954000",
+    "endTime": "2023-09-01T12:53:31.950954000"
 }
 ```
 
@@ -97,12 +103,12 @@
 
 ``` json
 {
-     "name" : "string",
-     "description": "string",
-     "price": "number",
-     "quantity": "number",
-     "startTime": "string",
-     "endTime": "string"
+    "name": "멋진스마트폰",
+    "price": "1000",
+    "description" : "멋진 스마트폰 설명",
+    "quantity" : 123
+    "startTime": "2023-08-22T12:53:31.950954000",
+    "endTime": "2023-09-01T12:53:31.950954000"
 }
 ```
 
@@ -137,16 +143,18 @@
 ``` json
 {
      "products" : [
-            {
-                "productId": "number",
-                "name": "string",
-                "price": "number",
-                "startTime": "string",
-                "endTime": "string"
-            }
+        {
+            "productId": 482432227901911225,
+            "name": "멋진스마트폰",
+            "price": "1000",
+            "description" : "멋진 스마트폰 설명",
+            "quantity" : 123
+            "startTime": [ 2023, 8, 22, 12, 53, 31, 950954000 ],
+            "endTime": [ 2023, 9, 1, 12, 53, 31, 950954000 ]
+        }
      ],
-     "page" : "number",
-     "totalPage" : "number"
+     "page" : 1,
+     "totalPage" : 1
 }
 ```
 
@@ -166,13 +174,13 @@
 
 ``` json
 {
-     "productId": "number",
-     "name": "string",
-     "description": "string",
-     "price": "number",
-     "quantity": "number",
-     "startTime": "string",
-     "endTime": "string"
+    "productId": 482432227901911225,
+    "name": "멋진스마트폰",
+    "price": "1000",
+    "description" : "멋진 스마트폰 설명",
+    "quantity" : 123
+    "startTime": [ 2023, 8, 22, 12, 53, 31, 950954000 ],
+    "endTime": [ 2023, 9, 1, 12, 53, 31, 950954000 ]
 }
 ```
 
@@ -199,13 +207,13 @@
 
 ``` json
 {
-     "productId": "number",
-     "name": "string",
-     "description": "string",
-     "price": "number",
-     "quantity": "number",
-     "startTime": "string",
-     "endTime": "string"
+    "productId": 482432227901911225,
+    "name": "멋진스마트폰",
+    "price": "1000",
+    "description" : "멋진 스마트폰 설명",
+    "quantity" : 123
+    "startTime": [ 2023, 8, 22, 12, 53, 31, 950954000 ],
+    "endTime": [ 2023, 9, 1, 12, 53, 31, 950954000 ]
 }
 ```
 
@@ -224,17 +232,23 @@
 
 ``` json
 {
-     "products" : [
-            {
-                "productId": "number",
-                "name": "string",
-                "price": "number",
-                "startTime": "string",
-                "endTime": "string"
-            }
-     ],
-     "page" : "number",
-     "totalPage" : "number"
+    "products": [
+        {
+            "productId": 482432227901911225,
+            "name": "멋진스마트폰",
+            "price": "1000",
+            "startTime": [ 2023, 8, 22, 12, 53, 31, 950954000 ],
+            "endTime": [ 2023, 9, 1, 12, 53, 31, 950954000 ]
+        },
+        {
+            "productId": 482432227901911225,
+            "name": "멋진스마트폰",
+            "price": "1000",
+            "startTime": [ 2023, 8, 22, 12, 53, 31, 950954000 ],
+            "endTime": [ 2023, 9, 1, 12, 53, 31, 950954000 ]
+        },
+    ],
+    "hasNext": true
 }
 ```
 
@@ -260,28 +274,24 @@
   - 성공 시 응답 코드: 200 OK
 
 ```json
-{ 
-	"cartId": "number",
-	"cartProducts": [
-		 { 
-			 "product": {
-				  "productId": "number",
-				  "name": "string",
-				  "price": "string",
-				  "imageUrl": "string"
-			 }, 
-			 "quantity": "number"
-		 },
-		 { 
-			 "product": { 
-				 "productId": "number",
-				 "name": "string",
-				 "price": "string",
-				 "imageUrl": "string"
-			 }, 
-		 "quantity": "number" 
-		} 
-	] 
+{
+    "cartId": "482432227901911225",
+    "cartProducts": [
+      {
+        "productId": 482432227901911225,
+        "name": "멋진스마트폰",
+        "price": "100000",
+        "quantity": 1,
+        "productRemainQuantity": 23,
+      },
+      {
+        "productId": 482432227901911226,
+        "name": "좋은스마트폰",
+        "price": "10000",
+        "quantity": 2,
+        "productRemainQuantity": 11,
+      },
+    ],
 }
 ```
 
@@ -387,7 +397,7 @@
 - **Response Body**
 ```json
 {
-	"orderId": "number"
+	"orderId": "482432227901911225"
 }
 ```
 
@@ -407,7 +417,7 @@
 - **Response Body**
 ```json
 {
-	"orderId": "number"
+	"orderId": "482432227901911225"
 }
 ```
 
@@ -428,24 +438,37 @@
   
 - **ResponseBody**
 ```json
-{ 
-	"orders" : [
-		{ 
-			"orderId" : "number",
-			"products" : [ 
-				{ 
-					"productId" : "number",
-					"name" : "string", 
-					"price" : "number", 
-					"quantity" : "number" 
-				}
-			],
-			"totalPrice": "number",
-			"createdAt": "string", 
-		}, 
-	], 
-	"page" : "number",
-	"totalPage" : "number"
+{
+    "orders": [
+        {
+            "orderId": 483257690673637896,
+            "products": [
+                {
+                    "productId": 482432227901911225,
+                    "name": "멋진스마트폰",
+                    "price": "1000",
+                    "quantity": 1
+                }
+            ],
+            "totalPrice": "1000",
+            "createdAt": [ 2023, 8, 26, 12, 53, 31, 950954000 ]
+        },
+        {
+            "orderId": 483257690673637896,
+            "products": [
+                {
+                    "productId": 482432227901911225,
+                    "name": "멋진스마트폰",
+                    "price": "1000",
+                    "quantity": 1
+                }
+            ],
+            "totalPrice": "1000",
+            "createdAt": [ 2023, 8, 26, 12, 53, 31, 950954000 ]
+        },
+    ],
+    "page": 1,
+    "totalPage": 1
 }
 ```
 
@@ -465,18 +488,18 @@
 
 - **Response Body**
 ```json
-{ 
-	"orderId" : "number",
-	"products" : [ 
-		{ 
-			"productId" : "number",
-			"name" : "string", 
-			"price" : "number", 
-			"quantity" : "number" 
-		}
-	],
-	"totalPrice": "number",
-	"createdAt": "string", 
+{
+    "orderId": 483257690673637896,
+    "products": [
+        {
+            "productId": 482432227901911225,
+            "name": "멋진스마트폰",
+            "price": "1000",
+            "quantity": 1
+        }
+    ],
+    "totalPrice": "1000",
+    "createdAt": [ 2023, 8, 26, 12, 53, 31, 950954000 ]
 }
 ```
 
@@ -549,7 +572,7 @@
 - **Response Body:**
 ```json
 {
-	"isSuccess": "boolean"
+        "payStatus": "SUCCESS"
 }
 ```
 
