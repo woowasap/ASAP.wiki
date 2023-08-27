@@ -23,12 +23,31 @@
         <li><a href="https://github.com/woowasap/ASAP/wiki/Code-%E2%80%90-Architecture">Code-Architecture</a></li>
     </ul>
 
-<h3>☀️ Sprint Review </h3>
+<h3> Sprint Review </h3>
 <ul>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-1">Sprint 1</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-2,-3,-4">Sprint 2, 3, 4</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-5,-6">Sprint 5, 6</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Sprint-7,-8">Sprint 7, 8</a></li>
+</ul>
+
+<h3> 💬 Meeting </h3>
+<ul>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230711">2023-07-11</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230712">2023-07-12</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230716">2023-07-16</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230723">2023-07-23</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230730">2023-07-30</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230802">2023-08-02</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230803">2023-08-03</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230806">2023-08-06</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230809">2023-08-09</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230817">2023-08-17</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230820">2023-08-20</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230821">2023-08-21</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230823">2023-08-23</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230825">2023-08-25</a></li>
+    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230827">2023-08-27</a></li>
 </ul>
 
 <h3> ⚙️ Sharing Skills</h3>
