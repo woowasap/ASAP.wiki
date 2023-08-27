@@ -43,7 +43,6 @@
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230806">2023-08-06</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230809">2023-08-09</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230817">2023-08-17</a></li>
-    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230820">2023-08-20</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230821">2023-08-21</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230823">2023-08-23</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230825">2023-08-25</a></li>
