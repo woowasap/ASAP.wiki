@@ -46,7 +46,6 @@
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230821">2023-08-21</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230823">2023-08-23</a></li>
     <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230825">2023-08-25</a></li>
-    <li><a href="https://github.com/woowasap/ASAP/wiki/Meeting-20230827">2023-08-27</a></li>
 </ul>
 
 <h3> ⚙️ Sharing Skills</h3>
