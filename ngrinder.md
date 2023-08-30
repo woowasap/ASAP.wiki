@@ -131,7 +131,7 @@ class TestRunner {
 
 ## NGrinder 의 단점
 1. Thread 기반으로 구현되어 있어 성능과 동시성에 대해 제한이 있습니다.
-2. 스트립트를 작성해야하기 때문에 스트립트 작성 방법에 대한 학습이 필요합니다.
+2. 스크립트를 작성해야하기 때문에 스크립트 작성 방법에 대한 학습이 필요합니다.
 
 ### 참고 자료
 - https://velog.io/@hellonayeon/nGrinder-install-and-how-to-use-memo
