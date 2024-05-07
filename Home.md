@@ -69,7 +69,7 @@
             <a href="https://github.com/grolarkim"><I>grolarkim</I></a>
         </td>
         <td>
-            <img src="https://github.com/pushedrumex.png?size=100">
+            <img src="https://github.com/pushedrumex.png" width = 100>
             <br>
             <a href="https://github.com/pushedrumex"><I>pushedrumex</I></a>
         </td>
